@@ -1,6 +1,6 @@
-## linkedInAPIClass
+# linkedInAPIClass
 
-### Constructor
+## Constructor
 **Description**: Initializes a new instance of the `linkedInAPIClass`.
 
 **Parameters**:
@@ -12,7 +12,7 @@
 const api = new linkedInAPIClass(true, false);
 ```
 
-### evade
+## evade
 **Description**: A function to try and trick the LinkedIn API rate limit/bot detector.
 
 **Returns**: 
@@ -23,7 +23,7 @@ const api = new linkedInAPIClass(true, false);
 await api.evade();
 ```
 
-### searchCompanies
+## searchCompanies
 **Description**: Searches for companies on LinkedIn based on a keyword.
 
 **Parameters**:
@@ -42,7 +42,7 @@ await api.evade();
 const companies = await api.searchCompanies("biotechnology", undefined, 500, 0, true, false);
 ```
 
-### getConnections
+## getConnections
 > [!NOTE]  
 > This method is called from the [LinkedInProfile](https://github.com/ION606/linkedin-api/wiki/LinkedInProfile) class
 
@@ -63,7 +63,7 @@ const companies = await api.searchCompanies("biotechnology", undefined, 500, 0, 
 const connections = await api.getConnections("entityName", "urn:li:entity:12345", [1, 2], 500, 0);
 ```
 
-### sendConnectionRequest
+## sendConnectionRequest
 > [!NOTE]  
 > This method is called from the [LinkedInProfile](https://github.com/ION606/linkedin-api/wiki/LinkedInProfile) class
 
@@ -81,7 +81,7 @@ const connections = await api.getConnections("entityName", "urn:li:entity:12345"
 const response = await api.sendConnectionRequest("urn:li:member:67890", "I'd like to connect with you on LinkedIn.");
 ```
 
-### searchEmployees
+## searchEmployees
 > [!NOTE]  
 > This method is called from the [Company](https://github.com/ION606/linkedin-api/wiki/Company) class
 
@@ -103,7 +103,7 @@ const response = await api.sendConnectionRequest("urn:li:member:67890", "I'd lik
 const employees = await api.searchEmployees("John Appleseed", 50, true, ["1418841"], [1]);
 ```
 
-### _makeReq
+## _makeReq
 **Description**: Makes a request to the LinkedIn API.
 
 **Parameters**:
@@ -119,7 +119,7 @@ const employees = await api.searchEmployees("John Appleseed", 50, true, ["141884
 const response = await api._makeReq("some/request/path", false, true);
 ```
 
-### login
+## login
 > [!CAUTION]  
 > If this method throws an error, there is nothing that can be done most of the time, as it is probably a CAPCHA check. A possible workaround is to manually get the `Cookie` header from a request in the browser, then adding it to a `cookie.txt` file yourself for the program to read
 
