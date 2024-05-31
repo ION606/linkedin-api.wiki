@@ -43,20 +43,45 @@ const randomNumber = randomIntFromInterval(1, 10); // Generates a random number 
 const isWithinRange = inRange(5, 1, 10); // Returns true if 5 is between 1 and 10
 ```
 
-## parseIncludedData
-**Description**: Dynamically creates class instances based on the type of data included.
+## findRangeIndex
+**Description**: Finds the range index for a given number based on predefined company size ranges.
 
 **Parameters**:
-- `Array<Object>`: An array of objects to be processed.
-- `linkedInAPIClass`: Reference to the API class.
-- `boolean`: Whether to exclude generic objects.
+- `number`: The number to find the range index for.
 
 **Returns**: 
-- `[SocialActivityCounts | Group | Company | GenericEntity]`: An array of instances of `SocialActivityCounts`, `Group`, `Company`, or `GenericEntity`.
+- `string`: The range index corresponding to the given number.
+- `number`: Returns -1 if the number does not fit any range.
 
 **Example**
 ```js
-const includedData = [...]; // Array of data objects
-const apiRef = new linkedInAPIClass();
-const result = parseIncludedData(includedData, apiRef, false);
+const rangeIndex = findRangeIndex(150); // Returns "D"
+```
+
+## numsToSizes
+**Description**: Converts an array of numbers to a string representing company size ranges.
+
+**Parameters**:
+- `Array<number>`: An array of numbers representing company sizes.
+
+**Returns**: 
+- `string`: A string representing the company size ranges.
+
+**Example**
+```js
+const sizes = numsToSizes(10, 50, 200); // Returns "B,C,D"
+```
+
+## numToConDegs
+**Description**: Converts an array of numbers to a string representing connection degrees.
+
+**Parameters**:
+- `Array<1 | 2 | 3>`: An array of numbers representing connection degrees.
+
+**Returns**: 
+- `string`: A string representing the connection degrees.
+
+**Example**
+```js
+const conDegs = numToConDegs([1, 2, 3]); // Returns "F,S,O"
 ```
