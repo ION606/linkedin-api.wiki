@@ -44,7 +44,7 @@ const companies = await api.searchCompanies("biotechnology", undefined, 500, 0, 
 
 ### getConnections
 > [!NOTE]  
-> This method is called from the `Employee` class
+> This method is called from the [LinkedInProfile](https://github.com/ION606/linkedin-api/wiki/LinkedInProfile) class
 
 **Description**: Retrieves connections for a specified entity.
 
@@ -65,7 +65,7 @@ const connections = await api.getConnections("entityName", "urn:li:entity:12345"
 
 ### sendConnectionRequest
 > [!NOTE]  
-> This method is called from the `LinkedInProfile` class
+> This method is called from the [LinkedInProfile](https://github.com/ION606/linkedin-api/wiki/LinkedInProfile) class
 
 **Description**: Sends a connection request to a specified LinkedIn member.
 
@@ -83,7 +83,7 @@ const response = await api.sendConnectionRequest("urn:li:member:67890", "I'd lik
 
 ### searchEmployees
 > [!NOTE]  
-> This method is called from the `Company` class
+> This method is called from the [Company](https://github.com/ION606/linkedin-api/wiki/Company) class
 
 **Description**: Searches for employees on LinkedIn based on a keyword.
 
