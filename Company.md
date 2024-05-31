@@ -1,6 +1,6 @@
 # The Company class
 
-### Constructor
+## Constructor
 > [!NOTE]  
 > This constructor is usually called from the `linkedInAPIClass` class, and is structured to work with the response received from the LinkedIn API
 
@@ -23,7 +23,7 @@ const data = {
 const company = new Company(data, apiInstance);
 ```
 
-### getEmployees
+## getEmployees
 **Description**: Gets the employees of a company.
 
 **Parameters**:
@@ -38,7 +38,7 @@ const company = new Company(data, apiInstance);
 const employees = await company.getEmployees(100, false);
 ```
 
-### toObj
+## toObj
 **Description**: Converts the company instance to a plain object.
 
 **Returns**: 
@@ -50,7 +50,7 @@ const companyObj = company.toObj();
 console.log(companyObj);
 ```
 
-### searchEmployees
+## searchEmployees
 **Description**: Searches for employees in the company based on a name.
 
 **Parameters**:
@@ -66,7 +66,7 @@ console.log(companyObj);
 const employees = await company.searchEmployees("John Doe", 50, true);
 ```
 
-### getInfo
+## getInfo
 **Description**: Retrieves information about the company.
 
 **Returns**: 
@@ -78,7 +78,7 @@ const info = await company.getInfo();
 console.log(info);
 ```
 
-### checkIfCompleted
+## checkIfCompleted
 **Description**: Checks if the company instance has all necessary parameters.
 
 **Returns**: 
@@ -90,7 +90,7 @@ const isComplete = company.checkIfCompleted();
 console.log(isComplete); // true or false
 ```
 
-### awaitCompanyURL
+## awaitCompanyURL
 > [!TIP]
 > This method exists because in order to get the company homepage's URL, you actually have to perform a GET request to their LinkedIn page and JS constructors are not async.
 
