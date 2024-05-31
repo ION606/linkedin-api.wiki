@@ -65,7 +65,7 @@ const connections = await api.getConnections("entityName", "urn:li:entity:12345"
 
 ### sendConnectionRequest
 > [!NOTE]  
-> This method is called from the `Employee` class
+> This method is called from the `LinkedInProfile` class
 
 **Description**: Sends a connection request to a specified LinkedIn member.
 
